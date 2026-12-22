@@ -1,0 +1,24 @@
+{
+  "name": "scaffold-plugin",
+  "version": "0.0.1",
+  "description": "Adds a /new-plugin slash command that scaffolds a minimal DSH plugin directory.",
+  "type": "module",
+  "main": "index.js",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "scaffold",
+    "plugin-template"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajiu-dsh/scaffold-plugin.git"
+  },
+  "homepage": "https://github.com/ajiu-dsh/scaffold-plugin",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

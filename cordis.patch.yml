@@ -1,0 +1,3 @@
+- insert:
+    - id: scaffold-plugin
+      name: 'scaffold-plugin'
